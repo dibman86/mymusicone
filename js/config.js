@@ -8,10 +8,6 @@ function addPlaylist() {
 					idplaylist:'PLUgDwadmi7tzVLqQOt8JoBx26CM6eKmIx'
 				},
 				{
-					name:'CHeb Bilal',
-					idplaylist:'PLUgDwadmi7twMN3bvUrJdgkcbhalu9vQ6'
-				},
-				{
 					name:'Gnawa Guembri Cover',
 					idplaylist:'PLVBYjI-43snJlNuLmiBXnSoxnCrJIMVGJ'
 				},
