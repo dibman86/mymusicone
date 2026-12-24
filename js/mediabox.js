@@ -646,7 +646,8 @@
 			function changeOverlay(val){
 				if(resultsplit){
 					var bgoverlaydiff = Math.round(val * resultsplit[0].cells.length);
-					var invisiblecelllenght = wrapper.querySelectorAll('.grid .cell-grid .cell.invisible').length;
+					var invisiblecelllenght = wrapper?.querySelectorAll('.grid .cell-grid .cell.invisible').length || null;
+					if(!invisiblecelllenght) return;
 					if(bgoverlaydiff !== nextvaluesplit){
 						for (var i = 0; i < invisiblecelllenght ; i++) {
 							if(resultsplit[0].cells[i]) resultsplit[0].cells[i].classList.remove('invisible');
