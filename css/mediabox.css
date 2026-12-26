@@ -855,6 +855,15 @@
 	background: transparent;
 }
 
+.video-container .revenir span >span,
+.video-container .avancer span >span{
+	display: inline-block;
+	-webkit-transform: scale(1.5);
+	-moz-transform: scale(1.5);
+	-o-transform: scale(1.5);
+	transform: scale(1.5);
+}
+
 .video-container .revenir{
 	left: 10%;
 }
